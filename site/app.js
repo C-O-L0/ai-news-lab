@@ -103,6 +103,8 @@ function bindChips(rerender) {
 
 const passes = (a) => !tagFilter.size || a.tags.some((t) => tagFilter.has(t));
 
+const plural = (n, word, words = word + "s") => `${n} ${n === 1 ? word : words}`;
+
 async function viewDay(date) {
   const idx = await loadIndex();
   if (!idx.days.length) return emptyState();
@@ -113,7 +115,7 @@ async function viewDay(date) {
     const list = day.articles.filter(passes);
     app.innerHTML = `
       <h1 class="page">${isLatest ? "Today's lab" : "Lab"}</h1>
-      <p class="sub">${fmtDate(day.date)} · ${day.articles.length} stories, each with a hands-on project</p>
+      <p class="sub">${fmtDate(day.date)} · ${plural(day.articles.length, "story", "stories")}, each with a hands-on project</p>
       ${tagChips(day.articles)}
       <div class="cards">${list.map((a) => card(day.date, a)).join("") || `<div class="empty">No stories match the selected tags.</div>`}</div>`;
     bindChips(render);
@@ -268,7 +270,7 @@ async function viewArchive() {
   const render = () => {
     const allArticles = idx.days.flatMap((d) => d.articles);
     app.innerHTML = `<h1 class="page">Archive</h1>
-      <p class="sub">${idx.days.length} day(s) · ${allArticles.length} projects</p>
+      <p class="sub">${plural(idx.days.length, "day")} · ${plural(allArticles.length, "project")}</p>
       ${tagChips(allArticles)}
       ${idx.days.map((d) => {
         const list = d.articles.filter(passes);

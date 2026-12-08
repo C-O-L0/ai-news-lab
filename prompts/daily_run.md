@@ -30,7 +30,8 @@ If a chosen story's text is thin, you may read the original URL yourself for mor
 ## 3. For each story create `content/DATE/<slug>/`
 
 `<slug>` is short kebab-case (e.g. `sqlite-jsonb-speedup`). Look at
-`content/2026-12-08/` (the sample day) for a complete reference of every file.
+`examples/2026-12-08/speculative-decoding-explained/` for a complete reference of every file
+(article style, project.md format, starter/solution/tests layout).
 
 ### meta.json
 ```json
