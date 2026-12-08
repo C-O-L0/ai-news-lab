@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0d1117">
+  <meta name="description" content="Daily AI & software engineering news, turned into hands-on mini projects.">
+  <title>AI News Lab</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/"><span class="logo">⚗️</span> AI News Lab</a>
+    <nav>
+      <a href="#/" data-nav="today">Today</a>
+      <a href="#/projects" data-nav="projects">My projects</a>
+      <a href="#/archive" data-nav="archive">Archive</a>
+    </nav>
+  </header>
+  <main id="app" aria-live="polite"><p class="muted center">Loading…</p></main>
+  <footer class="foot muted">
+    Stories from <a href="https://news.ycombinator.com/" target="_blank" rel="noopener">Hacker News</a>.
+    Articles &amp; projects generated daily by an AI agent. Progress is stored only in this browser.
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

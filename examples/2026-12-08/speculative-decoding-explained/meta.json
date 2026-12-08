@@ -1,0 +1,17 @@
+{
+  "slug": "speculative-decoding-explained",
+  "title": "Speculative decoding: how LLMs get 2-3x faster without changing a single output token",
+  "summary": "A small 'draft' model guesses several tokens ahead and the big model checks them all in one pass. Here's why the output is provably identical and where the speed-up comes from.",
+  "source_url": "https://arxiv.org/abs/2211.17192",
+  "hn_url": "https://news.ycombinator.com/",
+  "hn_id": null,
+  "tags": ["ai", "llm", "research"],
+  "project": {
+    "title": "Build a speculative decoding simulator",
+    "difficulty": "intermediate",
+    "est_minutes": 45,
+    "language": "python",
+    "prerequisites": ["Python basics", "dicts and loops"],
+    "run": "python3 -m unittest discover tests -v"
+  }
+}
