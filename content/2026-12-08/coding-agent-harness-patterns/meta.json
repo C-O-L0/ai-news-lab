@@ -1,0 +1,17 @@
+{
+  "slug": "coding-agent-harness-patterns",
+  "title": "Harness engineering: why the system around a coding agent matters more than the prompt",
+  "summary": "Teams getting reliable work from coding agents are investing less in prompt wording and more in harnesses: repo knowledge bases, just-in-time context, fast validation loops, retry limits, and turning recurring mistakes into guardrails.",
+  "source_url": "https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/",
+  "hn_url": "https://news.ycombinator.com/item?id=50805448",
+  "hn_id": 50805448,
+  "tags": ["ai", "devtools", "llm"],
+  "project": {
+    "title": "Build a coding-agent harness with retry budgets and loop detection",
+    "difficulty": "beginner",
+    "est_minutes": 40,
+    "language": "python",
+    "prerequisites": ["Python basics", "dataclasses and dicts"],
+    "run": "python3 -m unittest discover tests -v"
+  }
+}

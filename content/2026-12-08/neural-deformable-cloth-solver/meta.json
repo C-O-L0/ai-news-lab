@@ -1,0 +1,17 @@
+{
+  "slug": "neural-deformable-cloth-solver",
+  "title": "NeDO: a 110K-parameter learned iterative solver that simulates cloth faster than real time",
+  "summary": "Neural Deformable Optimizer replaces the inner numerical solver of implicit Euler cloth simulation with a tiny graph network trained unsupervised on the physics energy itself—reaching zero intersections and generalizing to unseen meshes.",
+  "source_url": "https://zhoujingyu.com/nedo/",
+  "hn_url": "https://news.ycombinator.com/item?id=50803387",
+  "hn_id": 50803387,
+  "tags": ["ai", "research", "systems"],
+  "project": {
+    "title": "Build an implicit-Euler spring-mass cloth solver with iterative energy minimization",
+    "difficulty": "intermediate",
+    "est_minutes": 50,
+    "language": "python",
+    "prerequisites": ["Python basics", "basic calculus (gradients)"],
+    "run": "python3 -m unittest discover tests -v"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "linux-ipv6-firewall-bypass",
+  "title": "A 21-year-old u8 integer overflow in Linux IPv6 conntrack lets crafted packets bypass firewalls",
+  "summary": "CVE-2026-139281 hides in a single 8-bit offset variable inside Netfilter's IPv6 fragment reassembly code. When extension headers push that offset past 255 bytes, the firewall inspects the wrong port while the kernel delivers the packet anyway.",
+  "source_url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+  "hn_url": "https://news.ycombinator.com/item?id=50800830",
+  "hn_id": 50800830,
+  "tags": ["security", "systems", "infra"],
+  "project": {
+    "title": "Reproduce and patch the IPv6 u8 offset wrap firewall bypass",
+    "difficulty": "intermediate",
+    "est_minutes": 45,
+    "language": "python",
+    "prerequisites": ["Python basics", "bytes and slicing"],
+    "run": "python3 -m unittest discover tests -v"
+  }
+}
