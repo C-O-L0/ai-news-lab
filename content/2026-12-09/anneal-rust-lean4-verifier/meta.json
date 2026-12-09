@@ -1,0 +1,17 @@
+{
+  "slug": "anneal-rust-lean4-verifier",
+  "title": "Anneal: Google’s Lean 4 formal verifier for unsafe Rust",
+  "summary": "Safe Rust guarantees memory safety, but unsafe blocks and functional invariants still rely on human review. Google’s open-source Anneal lowers Rust MIR to Lean 4 and isolates verification inside a small, auditable Trusted Computing Base.",
+  "source_url": "https://github.com/google/anneal",
+  "hn_url": "https://news.ycombinator.com/item?id=50818064",
+  "hn_id": 50818064,
+  "tags": ["languages", "systems", "security"],
+  "project": {
+    "title": "Build a small-TCB contract verifier for a Rust-like MIR",
+    "difficulty": "intermediate",
+    "est_minutes": 50,
+    "language": "python",
+    "prerequisites": ["Python basics", "dataclasses and recursion"],
+    "run": "python3 -m unittest discover tests -v"
+  }
+}

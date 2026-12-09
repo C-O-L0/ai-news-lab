@@ -1,0 +1,17 @@
+{
+  "slug": "ed448-goldilocks-ecc",
+  "title": "Ed448 and the Goldilocks prime: why cryptographers look beyond P-384",
+  "summary": "Renewed concern over 256-bit elliptic curves has some engineers reaching for NIST P-384, despite its implementation pitfalls. John D. Cook explains why Ed448's golden-ratio prime offers stronger security, simpler complete formulas, and faster arithmetic.",
+  "source_url": "https://www.johndcook.com/blog/2026/12/06/ed448/",
+  "hn_url": "https://news.ycombinator.com/item?id=50788503",
+  "hn_id": 50788503,
+  "tags": ["security", "systems", "languages"],
+  "project": {
+    "title": "Implement Ed448 Goldilocks field and curve arithmetic",
+    "difficulty": "intermediate",
+    "est_minutes": 50,
+    "language": "python",
+    "prerequisites": ["Python basics", "modular arithmetic"],
+    "run": "python3 -m unittest discover tests -v"
+  }
+}
