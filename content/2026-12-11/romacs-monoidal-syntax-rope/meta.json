@@ -1,0 +1,17 @@
+{
+  "slug": "romacs-monoidal-syntax-rope",
+  "title": "Romacs replaces Emacs's single-threaded core with Rust ropes and O(log n) syntax trees",
+  "summary": "Romacs reimagines GNU Emacs in Rust by pairing persistent ropes with a B-tree of monoidal finite-state syntax summaries, cutting 40K-line syntax scanning from 108 ms to 594 microseconds. Here is how its snapshot-and-summary architecture works and why it avoids xi-editor's JSON-RPC trap.",
+  "source_url": "https://thanosapollo.org/posts/romacs-intro/",
+  "hn_url": "https://news.ycombinator.com/item?id=50823234",
+  "hn_id": 50823234,
+  "tags": ["systems", "devtools", "languages"],
+  "project": {
+    "title": "Build a persistent rope buffer with monoidal syntax summaries",
+    "difficulty": "intermediate",
+    "est_minutes": 55,
+    "language": "python",
+    "prerequisites": ["Python basics", "trees and recursion"],
+    "run": "python3 -m unittest discover tests -v"
+  }
+}

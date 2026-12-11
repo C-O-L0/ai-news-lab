@@ -1,0 +1,17 @@
+{
+  "slug": "gitlab-hidden-ai-context-sanitizer",
+  "title": "GitLab ships hidden AI instructions on every issue page—without an admin off switch",
+  "summary": "Since GitLab 19.2, every work item page has embedded a display:none block steering AI coding agents to read repo files and fetch an unpinned glab CLI doc on gitlab.com. Here is how the hidden injection works, why it caught self-hosters off guard, and how agent fetchers can enforce a real trust boundary.",
+  "source_url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+  "hn_url": "https://news.ycombinator.com/item?id=50843712",
+  "hn_id": 50843712,
+  "tags": ["security", "ai", "web"],
+  "project": {
+    "title": "Build an HTML trust-boundary sanitizer for coding agents",
+    "difficulty": "intermediate",
+    "est_minutes": 45,
+    "language": "python",
+    "prerequisites": ["Python basics", "HTML and regex basics"],
+    "run": "python3 -m unittest discover tests -v"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "qwen-svg-code-audio",
+  "title": "Qwen-SVG turns images, motion, and audio into editable SVG code",
+  "summary": "Instead of generating opaque pixels and waveforms, Qwen-SVG encodes visuals, animations, typography, and even windowed audio coefficients inside a single SVG file. Here is how its pure-code multimodal representation works and why editable media matters.",
+  "source_url": "https://github.com/QwenLM/Qwen-SVG",
+  "hn_url": "https://news.ycombinator.com/item?id=50837516",
+  "hn_id": 50837516,
+  "tags": ["ai", "llm", "research"],
+  "project": {
+    "title": "Build a CodeAudio and SVG multimedia synthesizer",
+    "difficulty": "intermediate",
+    "est_minutes": 50,
+    "language": "python",
+    "prerequisites": ["Python basics", "lists and math", "basic XML parsing"],
+    "run": "python3 -m unittest discover tests -v"
+  }
+}
